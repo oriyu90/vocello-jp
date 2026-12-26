@@ -159,7 +159,7 @@ struct SettingsScreen: View {
                             accessibilityIdentifier: "iosSettings_privacyPolicyRow",
                             value: "",
                             showsChevron: true,
-                            action: { open("https://studio-rizi.pages.dev/projects/vocello-jp/privacy") }
+                            action: { open("https://yukiorita.pages.dev/projects/vocello-jp/privacy") }
                         )
 
                         IOSSettingsReferenceDivider()

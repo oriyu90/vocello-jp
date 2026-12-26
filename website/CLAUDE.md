@@ -4,7 +4,7 @@ This file provides guidance to AI coding agents when working on the website in t
 
 ## What this is
 
-The production site is the **Vocello JP localization site** from `public/`. Its Japanese page is published as the canonical root from `oriyu90/studio-rizi` at `/projects/vocello-jp/`. The React + Vite application under `src/` is an upstream reference preview and must never be synchronized to the production path. For repo-wide conventions, see the root [`../CLAUDE.md`](../CLAUDE.md).
+The production site is the **Vocello JP localization site** from `public/`. Its Japanese page is published as the canonical root from `oriyu90/yukiorita` at `/projects/vocello-jp/`. The React + Vite application under `src/` is an upstream reference preview and must never be synchronized to the production path. For repo-wide conventions, see the root [`../CLAUDE.md`](../CLAUDE.md).
 
 ## Commands
 

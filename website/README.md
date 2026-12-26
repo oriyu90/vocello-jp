@@ -1,6 +1,6 @@
 # Vocello Website
 
-This directory contains the public Vocello JP localization site. The canonical root is the Japanese page and is published at `https://studio-rizi.pages.dev/projects/vocello-jp/` through the `oriyu90/studio-rizi` repository.
+This directory contains the public Vocello JP localization site. The canonical root is the Japanese page and is published at `https://yukiorita.pages.dev/projects/vocello-jp/` through the `oriyu90/yukiorita` repository.
 
 The React site under `src/` is an upstream reference preview. It must never be copied to the Studio RIZI production path. `npm run build` intentionally emits only the localized static site from `public/`.
 
@@ -25,8 +25,8 @@ When working from this directory, the same commands can be run without `--prefix
 ## Deployment
 
 1. Run `npm --prefix website run check`. The final `website/dist/` must contain the localized Japanese root, not the React reference page.
-2. Sync the resulting `website/dist/` into `oriyu90/studio-rizi` at `website/projects/vocello-jp/`.
-3. Run `npm test` in `studio-rizi` and push its `main` branch.
+2. Sync the resulting `website/dist/` into `oriyu90/yukiorita` at `website/projects/vocello-jp/`.
+3. Run `npm test` in `yukiorita` and push its `main` branch.
 
 Cloudflare Pages publishes the central repository's `website/` directory. The former standalone Pages project only provides a permanent redirect to the canonical URL.
 

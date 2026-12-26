@@ -7,7 +7,7 @@ import { fileURLToPath } from "node:url";
 const websiteRoot = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const publicRoot = path.join(websiteRoot, "public");
 const outputRoot = path.join(websiteRoot, "dist");
-const canonicalRoot = "https://studio-rizi.pages.dev/projects/vocello-jp/";
+const canonicalRoot = "https://yukiorita.pages.dev/projects/vocello-jp/";
 const publicBase = "/projects/vocello-jp/";
 
 async function copy(relativePath) {
